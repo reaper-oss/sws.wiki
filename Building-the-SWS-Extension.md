@@ -1,5 +1,3 @@
-#Building the SWS Extension
-
 ##Windows
 The project files are in Visual Studio 2013 format. Project files are also provided in MSVC 2008 format is for convenience, but these might not be maintained anymore in the future...
 
