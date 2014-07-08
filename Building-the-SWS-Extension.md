@@ -1,5 +1,5 @@
 ##Windows
-The project files are in Visual Studio 2013 format. MSVC 2008 format is also provided for convenience, but these might not be maintained anymore in the future...
+The project files are in Visual Studio 2013 format. MSVC 2008 format is also provided for convenience, but these project files might not be maintained anymore in the future...
 
 The build environment is setup to be portable.  All you need to do is set a Windows `REAPER_DIR` equal to the path to your REAPER executable.  Also set `REAPER64_DIR` to REAPER x64 if you plan to build/debug in x64. Make sure to generate the API header file from REAPER too (see below). 
 
