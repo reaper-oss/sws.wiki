@@ -1,5 +1,5 @@
 ##Windows
-The project files are in Visual Studio 2013 format. Project files are also provided in MSVC 2008 format is for convenience, but these might not be maintained anymore in the future...
+The project files are in Visual Studio 2013 format. MSVC 2008 format is also provided for convenience, but these might not be maintained anymore in the future...
 
 The build environment is setup to be portable.  All you need to do is set a Windows `REAPER_DIR` equal to the path to your REAPER executable.  Also set `REAPER64_DIR` to REAPER x64 if you plan to build/debug in x64. Make sure to generate the API header file from REAPER too (see below). 
 
@@ -22,22 +22,20 @@ WDL from Cockos http://www.cockos.com/wdl/ needs to be installed on your system.
 
 * `/<development root>/sws/reaper/sws_rpf_wrapper.h` - This file wraps the automatically generated file `reaper_plugin_functions.h`.  You need to generate the file by running REAPER's action "API: Write C++ API functions header". *Make sure the extension is not already installed though* (it would exports some of its own functions there too).  Then, if your REAPER is in a different directory, you'll need to customize this file to suit.
 
-* `/<development root>/sws/SnM/` - Code written by Jeffos.  Actions with S&M in the title.
+* `/<development root>/sws/SnM/` - Code written by Jeffos, actions with `S&M` in the title.
 
-* `/<development root>/sws/Fingers/` - Code contributed by Fingers.
+* `/<development root>/sws/Fingers/` - Code contributed by Fingers, actions with `FNG` in the title.
 
-* `/<development root>/sws/Breeder/` - Code contributed by Breeder.
-
-* `/<development root>/sws/Xenakios/` - Code initially written by Xenakios.
+* `/<development root>/sws/Breeder/` - Code contributed by Breeder, actions with `BR` in the title.
 
 * etc
 
 * `/<development root>/sws/AutoRender/` - Autorending utility, ported from AHK by Shane.
 
-* `/<development root>/sws/ + Color/Console/Freeze/MarkerActions/MarkerList/Snapshots/TrackList/` - These contain code for the SWS functionality with the same name.
+* `/<development root>/sws/Misc/` - General actions written by Tim.
 
-* `/<development root>/sws/ObjectState/` - Classes for parsing the text from Reaper's !GetObjectState() function.  Quite incomplete at the moment!
+* `/<development root>/sws/ + Color, Console, Freeze, MarkerActions, MarkerList, Snapshots, TrackList` - These contain code for the functionality with the same name, written by Tim.
+
+* `/<development root>/sws/ObjectState/` - Classes for parsing the text from REAPER GetObjectState() function.  Quite incomplete at the moment!
 
 * `/<development root>/sws/Utility/` - General utility classes
-
-* `/<development root>/sws/Misc/` - General actions written by SWS
