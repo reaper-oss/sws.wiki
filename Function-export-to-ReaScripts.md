@@ -10,6 +10,7 @@ SNM_AddReceive() example: here the prefix is `SNM_` (which stands for "S&M") but
 The way you can use such functions is the same on Windows OS and OSX. Your scripts just need to import "sws_python".
 Note: when importing "sws_python", the modules "reaper_python" (functions exported by REAPER) and "re" (regex expressions) and are also indirectly imported. See examples below.<br>
 
+
 **ReaScript Example:**
 
     from sws_python import *
