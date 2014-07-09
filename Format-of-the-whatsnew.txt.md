@@ -3,7 +3,7 @@ In the root of the project, there's a file "whatsnew.txt".  Any time changes are
 There's some special formatting rules, as this file is parsed to create the HTML you see at http://sws.mj-s.com/whatsnew.php:
   * Start a line with + to make it a bulleted list
   * Start a line with ! to make it a header (Header is added automatically by the build script, don't add yourself)
-  * URLs are automatically parsed.  If you want to have a URL with different text that the actual url, use a | symbol after the link, and after the text, eg `http:\\link.com|Link Text|`
+  * URLs are automatically parsed.  If you want to have a URL with different text that the actual url, use a | symbol after the link, and after the text, eg `http://link.com|Link Text|`
   * If you note an issue xxx, it will automatically be converted to a link.
 
 See the existing whatsnew.txt for examples.
