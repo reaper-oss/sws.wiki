@@ -16,7 +16,7 @@ WDL from Cockos http://www.cockos.com/wdl/ needs to be installed on your system.
 
 * `/<development root>/sws/` - Put the content of the source tree here. You can use a different name if you do not plan to build/release the extension ("sws" is required to generate LangPack files).
 
-* `/<development root>/sws/reaper/` - REAPER SDK interface / files
+* `/<development root>/sws/reaper/` - REAPER SDK interface / files. You do not need anything from the SDK since the only file you need (reaper_plugin.h) is included/updated in the SWS source tree with permission.
 
 * `/<development root>/sws/reaper/reaper_plugin.h` - This file is copyright Cockos and is only included here for convenience.  The original location of this file is http://www.reaper.fm/sdk/plugin/plugin.php.   I'll keep this file up to date in the source tree.
 
