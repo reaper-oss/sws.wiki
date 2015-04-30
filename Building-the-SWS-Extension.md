@@ -20,7 +20,7 @@ WDL from Cockos http://www.cockos.com/wdl/ needs to be installed on your system.
 
 * `/<development root>/sws/reaper/reaper_plugin.h` - This file is copyright Cockos and is only included here for convenience.  The original location of this file is http://www.reaper.fm/sdk/plugin/plugin.php.   I'll keep this file up to date in the source tree.
 
-* `/<development root>/sws/reaper/sws_rpf_wrapper.h` - This file wraps the automatically generated file `reaper_plugin_functions.h`.  You need to generate the file by running REAPER's action "API: Write C++ API functions header". *Make sure the extension is not already installed though* (it would exports some of its own functions there too).  Then, if your REAPER is in a different directory, you'll need to customize this file to suit.
+* `/<development root>/sws/reaper/sws_rpf_wrapper.h` - This file wraps the automatically generated file `reaper_plugin_functions.h`.  You need to generate the file by running REAPER's action "API: Write C++ API functions header". Then, if your REAPER is in a different directory, you'll need to customize this file to suit.
 
 * `/<development root>/sws/SnM/` - Code written by Jeffos, actions with `S&M` in the title.
 
