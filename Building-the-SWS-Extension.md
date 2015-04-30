@@ -1,7 +1,8 @@
 ##Windows
 The project files are in Visual Studio 2013 format. MSVC 2008 format is also provided for convenience, but these project files might not be maintained anymore in the future...
 
-The build environment is setup to be portable.  All you need to do is set a Windows `REAPER_DIR` equal to the path to your REAPER executable.  Also set `REAPER64_DIR` to REAPER x64 if you plan to build/debug in x64. Make sure to generate the API header file from REAPER too (see below). 
+The build environment is set up to be portable.  All you need to do is set a Windows environment variable `REAPER_DIR` to the folder where your REAPER executable is located.  Also set `REAPER64_DIR` to REAPER x64 if you plan to build/debug in x64. Make sure to generate the API header file `reaper_plugin_functions.h` from REAPER too (see below).
+When generating header, REAPER should detect `REAPER_DIR` or `REAPER64_DIR` and write header to that location. Note that SWS expects to find the generated header in path pointed to by `REAPER_DIR` or `REAPER64_DIR`
 
 ##OSX
 The project is built using XCode v3.1.  Pretty standard XCode project.  Use Debug mode for debug, release for universal binary build.  There's a post-build script setup to copy the dylib from the sws_osx directory to the `~/Library/Application Support/REAPER/UserPlugins` directory.
