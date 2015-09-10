@@ -165,6 +165,6 @@ Also see http://forum.cockos.com/showpost.php?p=941893&postcount=810
 When at least one of the following items changes:
 - Resources, i.e. changes in <development_root>/sws/sws_extension.rc
 - Content of the main menu > extensions, i.e. changes in <development_root>/sws/Menus.cpp
-- New/updated action names (the latter should be avoided since existing translations will be lost!)
+- New/updated action names (the latter should be avoided since existing translations will be broken!)
 - New source files using __LOCALIZE*()
 Note: in this case do not forget to update/commit the script "sws_build_template_langpack.sh"!
