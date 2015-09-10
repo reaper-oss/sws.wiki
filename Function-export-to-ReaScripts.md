@@ -1,12 +1,13 @@
-Some functions hosted by the SWS extension can be called from Python, EEL and Lua ReaScripts -- and other extension plugins (C++). To get the list of exported functions and detailed  documentation (parameters, return values, etc), see REAPER > Main menu > Help > ReaScript documentation.
+Some functions hosted by the SWS extension can be called from Python, EEL and Lua ReaScripts and from other extension plugins (C++). To get the list of exported functions and detailed documentation, see REAPER > Main menu > Help > ReaScript documentation.
 
 On Windows OS, everything is automatically installed with the extension.
 
 On OS X, everything is automatically installed with the extension for EEL and Lua ReaScripts. 
 For Python, just make sure to drag-drop all .py files from the installer (.dmg) into ~/Library/Application Support/REAPER/Scripts. Also, note Python scripts that use SWS functions must reside in this directory.
 
-There is no constraints for Lua or EEL ReaScripts that use SWS funtions.
-For Python ReaScripts, you need to import "sws_python".
+There is no constraints for Lua or EEL ReaScripts that use SWS functions.
+
+For Python ReaScripts, you need to import "sws_python".<br>
 Note: when importing "sws_python", the modules "reaper_python" (functions exported by REAPER) and "re" (regex expressions) and are also imported for you.
 
 
