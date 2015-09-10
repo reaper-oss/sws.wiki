@@ -1,17 +1,15 @@
-Some functions hosted by the SWS/S&M extension can be called from ReaScripts (Python) and/or other extension plugins (C++).<br>
-**To get the list of exported functions and detailed  documentation (parameters, return values, etc..): launch REAPER, Main menu > Help > HTML Lists > ReaScript documentation.**
+Some functions hosted by the SWS/S&M extension can be called from ReaScripts (Python, EEL and Lua) and/or other extension plugins (C++).<br>
+To get the list of exported functions and detailed  documentation (parameters, return values, etc), see REAPER > Main menu > Help > ReaScript documentation.
 
-On Windows OS, everything is automatically installed with the extension.<br>
-**On OS X, make sure to use the double-click command when installing the extension. Also, scripts using SWS/S&M functions must reside in ~/Library/Application Support/REAPER/Scripts.**
+On Windows OS, everything is automatically installed with the extension.
 
-Exported functions do not require the prefix `RPR_`, they have their own prefixes (this is to distinguish native and extension functions).
-SNM_AddReceive() example: here the prefix is `SNM_` (which stands for "S&M") but there are other prefixes like `FNG_` ("fingers").
+On OS X, everything is automatically installed with the extension for EEL and Lua ReaScripts. For Python, just make sure to drag-drop .py files from the installer (.dmg) to ~/Library/Application Support/REAPER/Scripts. Also, Python scripts that use SWS functions must reside in this directory.
 
-The way you can use such functions is the same on Windows OS and OSX. Your scripts just need to import "sws_python".
+There is no constraints for Lua or EEL ReaScripts that use SWS funtions. For Python, your scripts need to import "sws_python".
 Note: when importing "sws_python", the modules "reaper_python" (functions exported by REAPER) and "re" (regex expressions) and are also indirectly imported. See examples below.<br>
 
 
-**ReaScript Example:**
+**Python ReaScript Example:**
 
     from sws_python import *
 
