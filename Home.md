@@ -2,8 +2,8 @@
 
 The SWS extension is a collection of features that seamlessly integrate into [REAPER](http://www.reaper.fm), the Digital Audio Workstation (DAW) software by Cockos, Inc.
 
-**This GitHub page hosts the source code of the extension.**
-**For more information on the capabilities of the SWS extension or to download it, please visit the end-user website http://www.standingwaterstudios.com/reaper.**
+**GitHub hosts the source code of the extension.**
+**For more information on the capabilities of the SWS extension or to download it, please visit the end-user website http://www.sws-extension.org.**
 
 ##SWS Extension Wiki
 
