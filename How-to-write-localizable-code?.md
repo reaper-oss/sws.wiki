@@ -1,6 +1,4 @@
-##How to write localizable code?
-Any string that is displayed to the end user must not be hard coded but "localized" (so that it can be translated).
-For that Cockos kindly shared its localization code with us as well as detailed instructions, see below.
+Any string that is displayed to the end user must not be hard coded but "localized" (so that it can be translated). Cockos kindly shared its localization code with us as well as detailed instructions, see below.
 Thank you Cockos!
 
 ***
@@ -113,8 +111,8 @@ Finally, for resources, the menus and dialogs are localized automatically via a 
 
 ***
 
-##Slight updates for the SWS extension
-In comparison with these instructions, I have just added a little thing (in http://code.google.com/p/sws-extension/source/browse/trunk/GenLangPack/sws_build_sample_langpack.cpp) to easily register COMMAND_T tables: we have additional tags WANT_LOCALIZE_1ST`_``*`.
+#Slight updates for the SWS extension
+In comparison with these instructions, I have just added a little thing (development_root/sws/GenLangPack/sws_build_sample_langpack.cpp) to easily register COMMAND_T tables: we have additional tags WANT_LOCALIZE_1ST`_``*`.
 Notes: it avoids to fill the LangPack file with useless custom IDs (and users must not be able to translate them!). Also, COMMAND_T.menuText are not used anymore (well, apart for some color tools).
 
 If you have strings which are present in a table such as:
@@ -143,28 +141,28 @@ Then, supposing you reference these strings via bar[x].stringptr, you would use:
 
 **Note: WANT_LOCALIZE_1ST`_``*` also ignores strings containing "`[`Internal`]` " (i.e. do not localize internal/test actions)**
 
-##How to ease the job for translaters?
-- When your strings are tied to a dialog box (defined in sws_extension.rc), it is a good idea to use the same section sws_DLG_xxx, where xxx is the IDD of the dialog box
-- For messages (not attached to a dialog box defined in sws_extension.rc): "sws_mbox".
-- For undo point names: "sws_undo". Note: when possible it is better to use SWS_CMD_SHORTNAME(COMMAND_T`*`).
+#How to ease the job for translaters?
+- When your strings are tied to a dialog box (defined in sws_extension.rc), it is a good idea to use the same section name "sws_DLG_xxx", where xxx is the IDD of the dialog box
+- For simple message boxes (not attached to a dialog box defined in sws_extension.rc), use the section name "sws_mbox".
+- For undo points, use the section name "sws_undo" and the macro SWS_CMD_SHORTNAME() for the undo point name itself (job/=2 for translators: translating the action name will be enough).
 - For menus and context menus (not attached to a dialog box defined in sws_extension.rc): "sws_menu".
 - For the main extension menu: "sws_ext_menu".
 
 These section names are also consistent with REAPER ones.
 
-##How to generate the SWS template LangPack file?
-This is automated via a script (/<development_root>/sws/GenLangPack/sws_build_template_langpack.sh).
-This script requires the project source tree to be named "sws"</font>, i.e. /<development_root>/sws/.
-It relies on a tiny sub-project (see <development_root>/sws/GenLangPack/, Win32 only ATM) that you need to build first.
-This project is made of one file: the build_sample_langpack.cpp discussed above.
+#How to generate the SWS template LangPack file?
+This is automated via a script (development_root/sws/GenLangPack/sws_build_template_langpack.sh).
+This script requires the project source tree to be named "sws", i.e. development_root/sws/.
+It relies on a tiny sub-project (see development_root/sws/GenLangPack/, Win32 only ATM) that you need to build first.
+This project is made of one file: the build_sample_langpack.cpp discussed above.  
 Note: this script is itself automatically performed at release/upload time (see Install/build.bat).
 
 Also see http://forum.cockos.com/showpost.php?p=941893&postcount=810
 
-##When do I need to re-generate the SWS template LangPack file?
+#When do I need to re-generate the SWS template LangPack file?
 When at least one of the following items changes:
-- Resources, i.e. changes in <development_root>/sws/sws_extension.rc
-- Content of the main menu > extensions, i.e. changes in <development_root>/sws/Menus.cpp
+- Resources, i.e. changes in development_root/sws/sws_extension.rc
+- Content of the main menu > extensions, i.e. changes in development_root/sws/Menus.cpp
 - New/updated action names (the latter should be avoided since existing translations will be broken!)
-- New source files using __LOCALIZE*()
+- New source files using __LOCALIZE*()  
 Note: in this case do not forget to update/commit the script "sws_build_template_langpack.sh"!
