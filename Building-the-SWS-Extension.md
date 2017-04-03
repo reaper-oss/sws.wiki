@@ -5,6 +5,7 @@ git clone http://www-dev.cockos.com/wdl/WDL.git
 git clone https://github.com/reaper-oss/sws.git
 ```
 On Windows: set REAPER_DIR and/or REAPER64_DIR environment variables to point to your REAPER installation paths.
+Also generate reaper_plugin_functions.h from REAPER action "[developer] Write C++ API function header".
 
 ## Windows
 The project files are in Visual Studio 2013 format.
@@ -17,6 +18,8 @@ When generating header, REAPER should detect `REAPER_DIR` (or `REAPER64_DIR`) an
 ## OSX
 The project is built using XCode v3.x.6.  Pretty standard XCode project.  Use Debug mode for debug, release for universal binary build.  There's a post-build script setup to copy the dylib from the sws_osx directory to the `/Library/Application Support/REAPER/UserPlugins` directory by default.  There's a command line script to build and create installers in `Install/osx_build.command`.
 
+Generate the API header file `reaper_plugin_functions.h` from REAPER (run the action "[developer] Write C++ API functions header") and save to `/Applications/reaper_plugin_functions.h`.
+
 ## Linux
 Now in "beta" (next branch), SWS extension compiles under Linux.  You'll need `lib-gtk3.0-dev` and php.
 ```
@@ -24,6 +27,9 @@ git clone http://www-dev.cockos.com/wdl/WDL.git
 git clone https://github.com/reaper-oss/sws.git
 cd sws
 git checkout next
+```
+Generate the API header file `reaper_plugin_functions.h` from REAPER (run the action "[developer] Write C++ API functions header") and save to your sws directory.
+```
 make
 ln -s `pwd`/reaper_sws64.so .../REAPER/Plugins
 ```
