@@ -23,6 +23,7 @@ Now in "beta" (next branch), SWS extension compiles under Linux.  You'll need `l
 git clone http://www-dev.cockos.com/wdl/WDL.git
 git clone https://github.com/reaper-oss/sws.git
 cd sws
+git checkout next
 make
 ln -s `pwd`/reaper_sws64.so .../REAPER/Plugins
 ```
