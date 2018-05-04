@@ -66,6 +66,6 @@ WDL from Cockos http://www.cockos.com/wdl/ needs to be installed on your system.
 
 * `/<development root>/sws/Utility/` - General utility classes
 
-## Generating Python function wrappers (sws_python*.py)
-To generate the sws_python*.py file which contains the SWS Python function wrappers, Perl must be installed.
-The file is generated automatically during building SWS using the reascript_python.pl Perl script. This script requires the reascript_helper.pl Perl script which must be in an appropriate place (e.g. default Perl lib folder) for reascript_python.pl to find it.
+## Generating Python function wrappers (`sws_python*.py`)
+To generate the `sws_python*.py` file which contains the SWS Python function wrappers, Perl must be installed.
+The file is generated automatically during building SWS using the `reascript_python.pl` Perl script. This script requires the `reascript_helper.pl` Perl script which must be in an appropriate place (e.g. default Perl lib folder) for `reascript_python.pl` to find it.
