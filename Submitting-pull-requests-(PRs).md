@@ -2,9 +2,9 @@ If you want to submit a PR please consider the following:
 
 - It's a good idea to start working from the ['next'](https://github.com/reaper-oss/sws/tree/next) branch, rather than ['master'](https://github.com/reaper-oss/sws/tree/master) branch, since 'next' contains all the latest code changes.  
 'master' contains the code for official SWS releases, 'next' is where ongoing development happens and is used for pre-releases, so it's usually ahead of 'master'. 
-You can of course also create your own new branch(es) from 'next' and submit that as PR('s).
+You can of course also create your own new branch(es) from 'next' and submit that as PR(s).
 
-- Likewise PR's should be submitted to 'next', rather than 'master'.
+- Likewise PRs should be submitted to 'next', rather than 'master'.
 You can choose which branch your pull request should be merged into when creating it on GitHub:  
 ![alt text](https://i.imgur.com/UkVPQyO.jpg)
 
