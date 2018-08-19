@@ -14,4 +14,4 @@ You can choose which branch your pull request should be merged into when creatin
 Also see [Function export to ReaScripts](https://github.com/reaper-oss/sws/wiki/Function-export-to-ReaScripts)
 and [here](https://github.com/reaper-oss/sws/blob/44ad7237a13f8c77c9b44e893f86390f2cee99a6/ReaScript.cpp#L91).
 
-- If you adress [Open issues](https://github.com/reaper-oss/sws/issues?q=is%3Aopen+is%3Aissue) with your PRs put a keyword (such as 'fixes', 'closes') in your commit message or PR comment, so issues will get [auto closed](https://help.github.com/articles/closing-issues-using-keywords/) when PRs are merged into 'master'.
+- If you adress [Open issues](https://github.com/reaper-oss/sws/issues?q=is%3Aopen+is%3Aissue) with your PRs put a keyword (such as 'fixes #[issue number]', 'closes #[issue number]') in your commit message or PR comment, so issues will get [auto closed](https://help.github.com/articles/closing-issues-using-keywords/) when PRs are merged into 'master'.
