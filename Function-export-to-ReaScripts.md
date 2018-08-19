@@ -8,7 +8,7 @@ For Python, just make sure to drag-drop all .py files from the installer (.dmg) 
 There is no constraints for Lua or EEL ReaScripts that use SWS functions.
 
 
-**Exporting your own functions to ReaScript:**
+**Exporting your own functions to ReaScript:**  
 If you want to export your own functions to ReaScript, see infos [here](https://github.com/reaper-oss/sws/blob/44ad7237a13f8c77c9b44e893f86390f2cee99a6/ReaScript.cpp#L91).   
   
   
