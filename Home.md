@@ -16,3 +16,5 @@ The SWS extension is a collection of features that seamlessly integrate into [RE
 * [Format of the whatsnew.txt](https://github.com/Jeff0S/sws/wiki/Format-of-the-whatsnew.txt)
 
 * [Function export to ReaScripts](https://github.com/Jeff0S/sws/wiki/Function-export-to-ReaScripts)
+
+* [Submitting pull requests](https://github.com/reaper-oss/sws/wiki/Submitting-pull-requests)
