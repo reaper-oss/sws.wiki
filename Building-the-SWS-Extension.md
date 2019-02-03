@@ -1,19 +1,19 @@
 ## Quickstart (TL;DR)
 On all systems, pick a dev root and run:
 ```
-git clone http://www-dev.cockos.com/wdl/WDL.git
+git clone https://github.com/reaper-oss/WDL
 git clone https://github.com/reaper-oss/sws.git
 ```
 On Windows: set REAPER_DIR and/or REAPER64_DIR environment variables to point to your REAPER installation paths.
-Also generate reaper_plugin_functions.h from REAPER action "[developer] Write C++ API function header".
+Also generate reaper_plugin_functions.h from REAPER action "[developer] Write C++ API function header", and save to `<development root>\sws\reaper\reaper_plugin_functions.h`.
 
 ## Windows
-The project files are in Visual Studio 2013 format.
+The project files are in Visual Studio 2017 format.
 
 The build environment is set up to be portable.  All you need to do is set a Windows environment variable `REAPER_DIR` to the folder where your REAPER 32-bit executable is located.  Also set `REAPER64_DIR` to REAPER x64 if you plan to build/debug in x64.
 
 Make sure to generate the API header file `reaper_plugin_functions.h` from REAPER too (run the action "[developer] Write C++ API functions header").  
-When generating header, REAPER should detect `REAPER_DIR` (or `REAPER64_DIR`) and write the header to that location. Note that the SWS project expects to find the generated header in the path pointed to by `REAPER_DIR` (or `REAPER64_DIR`).
+When generating header, browse to the SWS code directory and save to the reaper folder.
 
 ## OSX
 The project is built using XCode v3.x.6.  Pretty standard XCode project.  Use Debug mode for debug, release for universal binary build.  There's a post-build script setup to copy the dylib from the sws_osx directory to the `/Library/Application Support/REAPER/UserPlugins` directory by default.  There's a command line script to build and create installers in `Install/osx_build.command`.
