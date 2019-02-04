@@ -8,6 +8,6 @@ You can of course also create your own new branch(es) from 'next' and submit tha
 You can choose which branch your pull request should be merged into when creating it on GitHub:  
 ![alt text](https://i.imgur.com/UkVPQyO.jpg)
 
-- It's suggested to update the whatsnew.txt, if you add / fix something, see [Format of the whatsnew.txt](https://github.com/Jeff0S/sws/wiki/Format-of-the-whatsnew.txt)
+- It's ~~suggested~~ required to update the whatsnew.txt, if you add / fix something, see [Format of the whatsnew.txt](https://github.com/Jeff0S/sws/wiki/Format-of-the-whatsnew.txt)
 
 - If you address [Open issues](https://github.com/reaper-oss/sws/issues?q=is%3Aopen+is%3Aissue) with your PRs put a keyword (such as 'fixes #[issue number]', 'closes #[issue number]') in your commit message or PR comment, so issues will get [auto closed](https://help.github.com/articles/closing-issues-using-keywords/) when PRs are merged into 'master'.
