@@ -1,7 +1,7 @@
 ## Quickstart (TL;DR)
 On all systems, pick a dev root and run:
 ```
-git clone https://github.com/reaper-oss/WDL
+git clone http://www-dev.cockos.com/wdl/WDL.git (alternatively: git clone https://github.com/justinfrankel/WDL.git)
 git clone https://github.com/reaper-oss/sws.git
 ```
 On Windows: set REAPER_DIR and/or REAPER64_DIR environment variables to point to your REAPER installation paths.
