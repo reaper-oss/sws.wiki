@@ -31,7 +31,7 @@ git checkout next
 Generate the API header file `reaper_plugin_functions.h` from REAPER (run the action "[developer] Write C++ API functions header") and save to your sws directory.
 ```
 make
-ln -s `pwd`/reaper_sws64.so .../REAPER/Plugins
+ln -s `pwd`/reaper_sws64.so ~/.config/REAPER/UserPlugins
 ```
 
 ## WDL
