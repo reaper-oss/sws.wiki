@@ -23,10 +23,10 @@ git submodules update --init
 # Run the REAPER action "[developer] Write C++ API functions header".
 # Save the file inside of the vendor directory.
 
-# Step 4: Generate the build files
+# Step 4: Generate the build tree
 cmake -B build
 
-# Step 5: Compile SWS and dependencies
+# Step 5: Compile SWS and its dependencies
 cmake --build build
 # or to copy SWS into REAPER's resource path after compiling it
 cmake --build build --target install
