@@ -19,15 +19,19 @@ cd sws
 # Step 2: Fetch dependencies (TagLib and WDL)
 git submodules update --init
 
-# Step 3: Generate the build files
+# Step 3: Generate reaper_plugin_functions.h
+# Run the REAPER action "[developer] Write C++ API functions header".
+# Save the file inside of the vendor directory.
+
+# Step 4: Generate the build files
 cmake -B build
 
-# Step 4: Compile SWS and dependencies
+# Step 5: Compile SWS and dependencies
 cmake --build build
 # or to copy SWS into REAPER's resource path after compiling it
 cmake --build build --target install
 
-# Step 5 (optional): Generate distribution packages
+# Step 6 (optional): Generate distribution packages
 (cd build && cpack)
 ```
 
