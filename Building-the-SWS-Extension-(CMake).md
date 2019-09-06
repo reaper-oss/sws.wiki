@@ -4,7 +4,7 @@ Software requirements:
   [Ninja](https://ninja-build.org/),
   [Visual Studio](https://visualstudio.microsoft.com/)–see the
   [Generators](#Generators) section below)
-- A C++11 compiler (MSVC or clang-cl on Windows)
+- A C++11 compiler (MSVC on Windows)
 - [CMake](https://cmake.org/) 3.13 or newer
 - git
 - Perl
