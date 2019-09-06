@@ -10,6 +10,12 @@ Software requirements:
 - Perl
 - PHP
 
+Supported platforms:
+
+- Linux (x86_64, i686, armv7l, aarch64)
+- macOS (x86_64, i386)
+- Windows (x64, x86)
+
 MSVC can be installed with the [Build Tools for Visual
 Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools)
 or the Visual Studio IDE. On macOS, the build tools can be installed using
