@@ -51,7 +51,7 @@ The following targets are available:
 - **`langpack`**: Generate SWS_Template.ReaperLangPack into
   &lt;build dir&gt;/BuildUtils
 
-https://cmake.org/cmake/help/latest/manual/cmake.1.html
+[Learn more about using CMake](https://cmake.org/cmake/help/latest/manual/cmake.1.html)
 
 ## Build configuration
 
@@ -101,7 +101,7 @@ build phase.
 cmake --build build --config RelWithDebInfo
 ```
 
-https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html
+[Learn more about CMake Generators](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html)
 
 ## Visual Studio
 
