@@ -47,7 +47,7 @@ cmake --build build --target install
 
 The following targets are available:
 
-- **`all`**: Build SWS and the Python ReaScript API wrapper
+- **`all`**: Build SWS and the Python ReaScript API wrapper (default target)
 - **`clean`**: Delete all generated files
   (can be run before building another target using `--clean-first`)
 - **`install`**: Build and install SWS into REAPER's resource directory
