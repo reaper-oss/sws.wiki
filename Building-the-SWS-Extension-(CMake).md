@@ -2,7 +2,7 @@ Software requirements:
 
 - A CMake-supported build system or IDE (eg. GNU make, [Ninja](https://ninja-build.org/), [Visual Studio](https://visualstudio.microsoft.com/)–see the [Generators](#Generators) section below)
 - A C++ compiler (must be MSVC or clang-cl on Windows)
-- [CMake](https://cmake.org/) 3.13+
+- [CMake](https://cmake.org/) 3.13 or newer
 - git
 - Perl
 - PHP
