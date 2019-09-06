@@ -114,7 +114,7 @@ cmake --build build --config RelWithDebInfo
 Use "Open a local folder" or File > Open > CMake. Visual Studio defaults to the
 Ninja generator when opening a CMake-based source directory.
 
-Write the path to your REAPER installation into Visual Studio's
+Write the path to your REAPER installation's resource path into Visual Studio's
 CMakeSettings.json > Show advanced settings > Install directory or the
 `"installRoot"` key (save to apply the new settings).
 
