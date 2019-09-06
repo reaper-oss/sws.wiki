@@ -97,9 +97,9 @@ cmake -B build -G "Visual Studio 15 2017 Win64"
 cmake -B build -G Xcode
 ```
 
-`CMAKE_BUILD_TYPE` has no effect when using one of the Visual Studio project
-generators. The build type is instead  set using the `--config` option in the
-build phase.
+`CMAKE_BUILD_TYPE` has no effect when using multi-configuration generators such
+as the Visual Studio or Xcode project generators. The build type is instead set
+using the `--config` option in the build phase.
 
 ```sh
 cmake --build build --config RelWithDebInfo
