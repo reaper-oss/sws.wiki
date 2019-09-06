@@ -1,13 +1,19 @@
 Software requirements:
 
-- A CMake-supported build system or IDE (eg. GNU make, [Ninja](https://ninja-build.org/), [Visual Studio](https://visualstudio.microsoft.com/)–see the [Generators](#Generators) section below)
+- A CMake-supported build system or IDE (eg. GNU make,
+  [Ninja](https://ninja-build.org/),
+  [Visual Studio](https://visualstudio.microsoft.com/)–see the
+  [Generators](#Generators) section below)
 - A C++ compiler (must be MSVC or clang-cl on Windows)
 - [CMake](https://cmake.org/) 3.13 or newer
 - git
 - Perl
 - PHP
 
-MSVC can be installed with the [Build Tools for Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools) or the Visual Studio IDE. On macOS, the build tools can be installed using `xcode-select --install` or Xcode.
+MSVC can be installed with the [Build Tools for Visual
+Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools)
+or the Visual Studio IDE. On macOS, the build tools can be installed using
+`xcode-select --install` or Xcode.
 
 ## Usage
 
@@ -80,7 +86,7 @@ cmake --build build/notaglib
 By default `cmake -B build` generates Unix Makefiles on Linux &amp; macOS and
 Visual Studio project files on Windows.
 
-```
+```sh
 cmake -B build -G Ninja # faster & recommended (use x64 or x86 Native Tools Command Prompt for VS20XX)
 cmake -B build -G "Visual Studio 16 2019" -A x64
 cmake -B build -G "Visual Studio 15 2017 Win64"
@@ -91,7 +97,7 @@ cmake -B build -G Xcode
 generators. The build type is instead  set using the `--config` option in the
 build phase.
 
-```
+```sh
 cmake --build build --config RelWithDebInfo
 ```
 
@@ -101,14 +107,19 @@ https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html
 
 (Visual Studio 2019 or newer)
 
-Use "Open a local folder" or File > Open > CMake. Visual Studio defaults to the Ninja generator when opening a CMake-based source directory.
+Use "Open a local folder" or File > Open > CMake. Visual Studio defaults to the
+Ninja generator when opening a CMake-based source directory.
 
-Write the path to your REAPER installation into Visual Studio's CMakeSettings.json > Show advanced settings > Install directory or the "installRoot" key (save to apply the new settings).
+Write the path to your REAPER installation into Visual Studio's
+CMakeSettings.json > Show advanced settings > Install directory or the
+`"installRoot"` key (save to apply the new settings).
 
 ![Configuring the install directory](https://i.imgur.com/XVNTvBW.png)
 
-In View > Solution explorer: click on "Switch view" in the toolbar and select "CMake Targets View". Right click on "sws (shared library)":
+In View > Solution explorer: click on "Switch view" in the toolbar and select
+"CMake Targets View". Right click on "sws (shared library)":
 
 1. Set As Startup Project > reaper_sws-x64.dll (Install)
 2. Debug and launch settings > reaper_sws-x64.dll (Install)
-3. Write the path to your reaper.exe in the "exe" key (launch.vs.json). Backslashes must be escaped.
+3. Write the path to your reaper.exe in the `"exe"` key (launch.vs.json).
+   Backslashes must be escaped.
