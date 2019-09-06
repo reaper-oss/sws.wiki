@@ -6,9 +6,7 @@ Software requirements:
   [Generators](#Generators) section below)
 - A C++11 compiler (MSVC on Windows)
 - [CMake](https://cmake.org/) 3.13 or newer
-- git
-- Perl
-- PHP
+- git, Perl and PHP
 
 Supported platforms:
 
