@@ -13,7 +13,7 @@ Software requirements:
 MSVC can be installed with the [Build Tools for Visual
 Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools)
 or the Visual Studio IDE. On macOS, the build tools can be installed using
-`xcode-select --install` or Xcode.
+`xcode-select --install` or the Xcode IDE.
 
 ## Usage
 
