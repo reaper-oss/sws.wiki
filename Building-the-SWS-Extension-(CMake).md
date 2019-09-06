@@ -83,7 +83,7 @@ cmake --build build/notaglib
 
 ## Generators
 
-By default `cmake -B build` generates Unix Makefiles on Linux &amp; macOS and
+By default CMake generates Unix Makefiles on Linux &amp; macOS and
 Visual Studio project files on Windows.
 
 ```sh
