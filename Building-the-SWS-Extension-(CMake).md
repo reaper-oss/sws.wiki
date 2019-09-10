@@ -6,7 +6,7 @@ Software requirements:
   [Generators](#Generators) section below)
 - A C++11 compiler (MSVC on Windows)
 - [CMake](https://cmake.org/) 3.13 or newer
-- git, Perl and PHP
+- git, Perl (optional) and PHP
 
 Supported platforms:
 
@@ -34,7 +34,7 @@ git submodules update --init
 # Save the file inside of the vendor directory.
 
 # Step 4: Generate the build tree
-cmake -B build
+cmake -B build -DCMAKE_BUILD_TYPE=Debug
 
 # Step 5: Compile SWS and its dependencies
 cmake --build build
@@ -61,6 +61,7 @@ The following targets are available:
 
 ```
 cmake -B build \
+  -DBUILD_SWS_PYTHON=YES             \ # requires Perl
   -DUSE_TAGLIB=YES                   \
   -DSYSTEM_TAGLIB=YES                \
   -DCMAKE_BUILD_TYPE=Release         \ # Debug, Release, RelWithDebInfo or MinSizeRel
