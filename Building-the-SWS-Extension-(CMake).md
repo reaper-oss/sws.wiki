@@ -62,8 +62,7 @@ The following targets are available:
 ```
 cmake -B build \
   -DBUILD_SWS_PYTHON=YES             \ # requires Perl
-  -DUSE_TAGLIB=YES                   \
-  -DSYSTEM_TAGLIB=YES                \
+  -DUSE_SYSTEM_TAGLIB=NO             \
   -DCMAKE_BUILD_TYPE=Release         \ # Debug, Release, RelWithDebInfo or MinSizeRel
   -DCMAKE_OSX_ARCHITECTURES=x86_64   \ # i386 or x86_64
   -DCMAKE_OSX_DEPLOYMENT_TARGET=10.5 \ # lowest supported macOS version
