@@ -118,7 +118,7 @@ Put your REAPER installation's resource path into Visual Studio's
 CMakeSettings.json > Show advanced settings > Install directory or the
 `"installRoot"` key (save to apply the new settings).
 
-![Configuring the install directory](https://i.imgur.com/XVNTvBW.png)
+![Configuring the install directory](https://i.imgur.com/1KnJDbv.png)
 
 In View > Solution explorer: click on "Switch view" in the toolbar and select
 "CMake Targets View". Right click on "sws (shared library)":
