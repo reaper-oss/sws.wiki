@@ -38,7 +38,7 @@ cmake -B build -DCMAKE_BUILD_TYPE=Debug
 
 # Step 5: Compile SWS and its dependencies
 cmake --build build
-# or to copy SWS into REAPER's resource path after compiling it
+# or copy SWS into REAPER's resource path after compiling it
 cmake --build build --target install
 
 # Step 6 (optional): Generate distribution packages
@@ -81,8 +81,8 @@ folder (it's .gitignore-ed to not clutter the main source tree).
 cmake -B build/debug -DCMAKE_BUILD_TYPE=Debug
 cmake --build build/debug
 
-cmake -B build/notaglib -DUSE_TAGLIB=NO
-cmake --build build/notaglib
+cmake -B build/release -DCMAKE_BUILD_TYPE=Release
+cmake --build build/release
 ```
 
 ## Generators
