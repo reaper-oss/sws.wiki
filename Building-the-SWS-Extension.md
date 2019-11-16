@@ -27,7 +27,7 @@ git clone https://github.com/reaper-oss/sws
 cd sws
 
 # Step 2: Fetch dependencies (TagLib and WDL)
-git submodules update --init
+git submodule update --init
 
 # Step 3: Generate reaper_plugin_functions.h
 # Run the REAPER action "[developer] Write C++ API functions header".
