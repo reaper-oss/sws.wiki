@@ -22,26 +22,23 @@ or the Visual Studio IDE. On macOS, the build tools can be installed using
 ## Usage
 
 ```sh
-# Step 1: Clone the repository
-git clone https://github.com/reaper-oss/sws
+# Step 1: Clone the SWS repository
+git clone --recursive https://github.com/reaper-oss/sws
 cd sws
 
-# Step 2: Fetch dependencies (TagLib and WDL)
-git submodule update --init
+# Step 2: Generate reaper_plugin_functions.h
+# - Run the REAPER action "[developer] Write C++ API functions header".
+# - Save the file inside of the vendor directory.
 
-# Step 3: Generate reaper_plugin_functions.h
-# Run the REAPER action "[developer] Write C++ API functions header".
-# Save the file inside of the vendor directory.
-
-# Step 4: Generate the build tree
+# Step 3: Create and configure a build tree
 cmake -B build -DCMAKE_BUILD_TYPE=Debug
 
-# Step 5: Compile SWS and its dependencies
+# Step 4: Compile SWS
 cmake --build build
-# or copy SWS into REAPER's resource path after compiling it
+# or additionally copy it into your REAPER resource path
 cmake --build build --target install
 
-# Step 6 (optional): Generate distribution packages
+# Step 5 (optional): Generate distribution packages
 (cd build && cpack)
 ```
 
