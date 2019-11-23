@@ -22,7 +22,7 @@ or the Visual Studio IDE. On macOS, the build tools can be installed using
 ## Usage
 
 ```sh
-# Step 1: Clone the SWS repository
+# Step 1: Clone the repository
 git clone --recursive https://github.com/reaper-oss/sws
 cd sws
 
