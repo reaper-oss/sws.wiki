@@ -5,7 +5,7 @@ Software requirements:
   [Visual Studio](https://visualstudio.microsoft.com/)–see the
   [Generators](#Generators) section below)
 - A C++11 compiler (MSVC on Windows)
-- [CMake](https://cmake.org/) 3.13 or newer
+- [CMake](https://cmake.org/) 3.13.3 or newer
 - git, Perl (optional) and PHP
 
 Supported platforms:
