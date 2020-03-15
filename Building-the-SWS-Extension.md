@@ -51,6 +51,8 @@ The following targets are available:
   (as specified in `CMAKE_INSTALL_PREFIX`)
 - **`langpack`**: Generate SWS_Template.ReaperLangPack into
   &lt;build dir&gt;/BuildUtils
+- **`whatsnew`**: Generate whatsnew.html into
+  &lt;build dir&gt;/BuildUtils
 
 [Learn more about using CMake](https://cmake.org/cmake/help/latest/manual/cmake.1.html)
 
