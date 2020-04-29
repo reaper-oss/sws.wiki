@@ -16,8 +16,8 @@ Supported platforms:
 
 MSVC can be installed with the [Build Tools for Visual
 Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools)
-or the Visual Studio IDE. On macOS, the build tools can be installed using
-`xcode-select --install` or the Xcode IDE.
+or the Visual Studio IDE. On macOS 10.10+, the build tools can be installed using
+`xcode-select --install` or the Xcode IDE (version 7 or newer, up to version 9 for 32-bit support).
 
 ## Usage
 
