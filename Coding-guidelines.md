@@ -12,3 +12,8 @@ Major additions should be made in a modular format:
 We prefer:
   * Hard tabs, equal to 4 spaces
   * Spaces after commas in parameter lists(like, this);
+
+About the included .gitignore file:  
+.gitignore only includes files generated as part of the build process.  
+So local config files/folders (such as .vscode, .vs/, CMakeSettings.json) are purposely not included.  
+Contributors may add those to their user-wide .gitignore or .git/info/exclude for sws-specific personal ignore rules (see e.g. [here](https://help.github.com/en/github/using-git/ignoring-files)).
