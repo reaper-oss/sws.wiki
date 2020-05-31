@@ -1,4 +1,4 @@
-In the root of the project, there's a file "whatsnew.txt".  Any time changes are made to the repository, please update this file; add your new features at the top (i.e. above the section of the current version).
+In the root of the project, there's a file "whatsnew.txt".  ~~Any time changes are made to the repository, please update this file; add your new features at the top (i.e. above the section of the current version).~~ (this is no longer required, see [Submitting pull requests](https://github.com/reaper-oss/sws/wiki/Submitting-pull-requests).
 
 There's some special formatting rules, as this file is parsed to create the HTML you see at http://www.sws-extension.org/whatsnew.php:
   * Start a line with + to make it a bulleted list
