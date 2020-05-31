@@ -1,5 +1,7 @@
 When submitting pull request(s) (PR) please consider the following:
 
+- It's recommended to make changes in branches (e.g. create a feature/bugfix branch based on the current master branch and start working from there) instead of committing directly to master, because a fork's master branch will diverge when the next SWS version is released.
+
 - SWS is built targeting macOS 10.5. C++11 syntax and features can be used, but the use of standard library is limited to what's available in macOS 10.5's libstdc++. 
 
 - ~~It's ~~suggested~~ required to update the whatsnew.txt, if you add / fix something, see [Format of the whatsnew.txt](https://github.com/Jeff0S/sws/wiki/Format-of-the-whatsnew.txt)~~ 
