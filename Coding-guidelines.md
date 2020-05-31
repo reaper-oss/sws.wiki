@@ -1,5 +1,3 @@
-Please don't commit changes to the vcproj or sln files unless you add new source files.
-
 Major additions should be made in a modular format:
   * Make a new directory for your module (e.g. `TrackList`)
   * Each module should have its own !ModuleInit() function, called from the plugin entry point.
