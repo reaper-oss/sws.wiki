@@ -11,7 +11,7 @@ Software requirements:
 Supported platforms:
 
 - Linux (x86_64, i686, armv7l, aarch64)
-- macOS (x86_64, i386)
+- macOS (x86_64, i386, arm64)
 - Windows (x64, x86)
 
 MSVC can be installed with the [Build Tools for Visual
@@ -63,7 +63,7 @@ cmake -B build \
   -DBUILD_SWS_PYTHON=YES             \ # requires Perl
   -DUSE_SYSTEM_TAGLIB=NO             \
   -DCMAKE_BUILD_TYPE=Release         \ # Debug, Release, RelWithDebInfo or MinSizeRel
-  -DCMAKE_OSX_ARCHITECTURES=x86_64   \ # i386 or x86_64
+  -DCMAKE_OSX_ARCHITECTURES=x86_64   \ # i386, x86_64 or arm64
   -DCMAKE_OSX_DEPLOYMENT_TARGET=10.5 \ # lowest supported macOS version
   -DCMAKE_INSTALL_PREFIX="/path/to/reaper/resource/directory"
 
