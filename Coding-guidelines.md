@@ -8,8 +8,10 @@ Major additions should be made in a modular format:
 `sws_extension.cpp` contains the main plugin entry point, and sub-modules are initialized there.
 
 We prefer:
-  * Hard tabs, equal to 4 spaces
+  * Spaces for alignment
   * Spaces after commas in parameter lists(like, this);
+
+When possible try to match nearby code for indentation and general style. 
 
 About the included .gitignore file:  
 .gitignore only includes files generated as part of the build process.  
