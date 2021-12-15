@@ -11,7 +11,7 @@ The SWS extension is a collection of features that seamlessly integrate into [RE
 
 * [Coding guidelines](https://github.com/Jeff0S/sws/wiki/Coding-guidelines)
 
-* [How to write localizable code?](https://github.com/Jeff0S/sws/wiki/How-to-write-localizable-code%3F)
+* [How to write localizable code?](https://github.com/Jeff0S/sws/wiki/How-to-write-localizable-code)
 
 * [Format of the whatsnew.txt](https://github.com/Jeff0S/sws/wiki/Format-of-the-whatsnew.txt)
 
