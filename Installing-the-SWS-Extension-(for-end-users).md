@@ -15,4 +15,4 @@ xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/
 ``
 
 ### Windows  
-Launch the SWS extension installer and choose your REAPER install directory.
+Launch the SWS Extension installer and choose your REAPER install directory.
