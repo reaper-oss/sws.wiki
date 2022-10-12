@@ -9,12 +9,13 @@ tar -xf sws-2.12.1.3-Linux-aarch64.tar.xz -C ~/.config/REAPER
 
 ### macOS  
 See [here](https://forum.cockos.com/showpost.php?p=2265325&postcount=4).  
-Since the SWS Extension is not codesigned and not notarized, for macOS 10.15+ you can unquarantine it by running this from Terminal.app: 
+Since the SWS Extension is not codesigned and not notarized, for macOS 10.15+ you can unquarantine it by running this from Terminal.app:  
 Darwin-x86_64:  
 ``  
 xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws_extension.dylib  
 ``  
 ARM64:  
+``  
 xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws-arm64.dylib  
 ``  
 
