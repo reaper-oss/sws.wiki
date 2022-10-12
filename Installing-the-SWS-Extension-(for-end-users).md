@@ -13,7 +13,7 @@ tar -xf sws-2.12.1.3-Linux-aarch64.tar.xz -C ~/.config/REAPER
 
 https://forum.cockos.com/showpost.php?p=2265325
 
-Since the SWS Extension is not codesigned and not notarized, users of macOS Catalina or newer need to click on "Allow Anyway" in System Preferences > Security & Privacy after launching REAPER once for SWS to load when installed for the first time.
+Since the SWS Extension is not codesigned nor notarized, users of macOS Catalina or newer need to click on "Allow Anyway" in System Preferences > Security & Privacy after launching REAPER once for SWS to load when installed for the first time.
 
 This can also be done manually by running this command from Terminal.app:  
 
