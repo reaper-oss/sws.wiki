@@ -15,7 +15,7 @@ https://forum.cockos.com/showpost.php?p=2265325
 
 Since the SWS Extension is not codesigned nor notarized, users of macOS Catalina or newer need to click on "Allow Anyway" in System Preferences > Security & Privacy after launching REAPER once for SWS to load after installation.
 
-This can also be done manually by running this command from Terminal.app:  
+This can also be done manually by running this command using Terminal.app:  
 
 ```
 xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws_*.dylib  
