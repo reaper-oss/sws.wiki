@@ -1,6 +1,6 @@
 When submitting pull request(s) (PR) please consider the following:
 
-- PRs should be generally be based on master, unless specifically meant for another branch.
+- PRs should generally be based on master, unless specifically meant for another branch.
 
 - It's recommended to make changes in branches (e.g. create a feature/bugfix branch based on the current master branch and start working from there) instead of committing directly to master, because a fork's master branch will diverge when the next SWS version is released.
 
