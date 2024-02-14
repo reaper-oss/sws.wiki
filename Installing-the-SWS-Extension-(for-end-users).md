@@ -1,4 +1,4 @@
-**Note:** SWS may now be installed using ReaPack as of version 2.14. It is available from the default ReaTeam Extensions repository.
+**Note:** SWS may now be installed using [ReaPack](https://reapack.com/) as of version 2.14. It is available from the default ReaTeam Extensions repository.
 
 ---
 
