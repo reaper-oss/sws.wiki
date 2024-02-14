@@ -1,3 +1,7 @@
+**Note:** SWS may now be installed using ReaPack as of version 2.14. It is available from the default ReaTeam Extensions repository.
+
+---
+
 Make sure you download the correct architecture matching your REAPER version (32/64-bit, x86/ARM).  
 
 ### Linux
@@ -18,7 +22,7 @@ Since the SWS Extension is not codesigned nor notarized, users of macOS Catalina
 This can also be done manually by running this command using Terminal.app:  
 
 ```
-xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws_*.dylib  
+xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws-*.dylib  
 ```
 
 ### Windows
