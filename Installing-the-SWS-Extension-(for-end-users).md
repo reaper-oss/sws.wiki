@@ -22,7 +22,7 @@ Since the SWS Extension is not codesigned nor notarized, users of macOS Catalina
 This can also be done manually by running this command using Terminal.app:  
 
 ```
-xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws-*.dylib  
+xattr -d com.apple.quarantine ~/Library/Application\ Support/REAPER/UserPlugins/reaper_sws-*.dylib
 ```
 
 ### Windows
